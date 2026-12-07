@@ -1,0 +1,6 @@
+# Tested analysis packages, Python 3.12.16
+# Jupyter Notebook or JupyterLab is the interface for opening the ipynb.
+pandas==2.2.3
+numpy==2.3.5
+scikit-learn==1.8.0
+matplotlib==3.10.8
